@@ -1,0 +1,291 @@
+/* Mohamed Adel portfolio. One column, one accent, no framework. */
+
+:root {
+  --bg: #faf8f4;
+  --ink: #16202a;
+  --muted: #5c6773;
+  --rule: #e2ddd3;
+  --accent: #0f5257;
+  --accent-soft: #e8efee;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --measure: 46rem;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  font-kerning: normal;
+}
+
+.wrap {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.skip {
+  position: absolute;
+  left: -9999px;
+}
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  background: #fff;
+  padding: .5rem .75rem;
+  border: 1px solid var(--accent);
+}
+
+/* ---------- masthead ---------- */
+
+.masthead {
+  padding: 5.5rem 0 3rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.place {
+  margin: 0 0 1.75rem;
+  font-size: .78rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 7vw, 4.1rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.role {
+  font-family: var(--serif);
+  font-size: clamp(1.15rem, 2.6vw, 1.4rem);
+  font-style: italic;
+  color: var(--accent);
+  margin: .6rem 0 0;
+}
+
+.lede {
+  max-width: 34rem;
+  margin: 1.6rem 0 0;
+  font-size: 1.06rem;
+  color: #2b3540;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.6rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  font-size: .95rem;
+}
+
+.links a { text-decoration: none; border-bottom: 1px solid rgba(15, 82, 87, .35); padding-bottom: 1px; }
+.links a:hover { border-bottom-color: var(--accent); }
+
+/* ---------- sections ---------- */
+
+section { padding: 3.25rem 0 0; }
+
+h2 {
+  font-size: .78rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+  padding-bottom: .7rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.body p { margin: 0 0 1.1rem; }
+.body p:last-child { margin-bottom: 0; }
+
+.section-note {
+  margin: -0.6rem 0 1.75rem;
+  font-size: .92rem;
+  color: var(--muted);
+}
+
+/* ---------- experience ---------- */
+
+.job {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 0 2rem;
+}
+
+.when .years {
+  margin: 0;
+  font-size: .82rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.when .where {
+  margin: .2rem 0 0;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.what h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: -.35rem 0 .15rem;
+}
+
+.org {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.duties {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.duties li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: .6rem;
+}
+
+.duties li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .62em;
+  width: .38rem;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* ---------- skills ---------- */
+
+.skills {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2.5rem;
+}
+
+.skills dt {
+  font-size: .78rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .25rem;
+}
+
+.skills dd {
+  margin: 0;
+  font-size: .97rem;
+  line-height: 1.55;
+}
+
+/* ---------- projects ---------- */
+
+.project {
+  border-top: 1px solid var(--rule);
+  padding: 1.5rem 0 0;
+  margin-bottom: 1.9rem;
+}
+
+.project:first-of-type { border-top: none; padding-top: 0; }
+
+.project h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.3rem;
+  margin: 0 0 .6rem;
+}
+
+.project h3 a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.project h3 a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+
+.project p { margin: 0 0 .55rem; font-size: .97rem; }
+
+.project .problem { color: var(--muted); }
+
+/* ---------- education ---------- */
+
+.edu-line {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+
+/* ---------- contact + footer ---------- */
+
+.links--contact { margin-top: 1.25rem; }
+
+footer {
+  margin-top: 4rem;
+  padding-block: 1.5rem 3rem;
+  border-top: 1px solid var(--rule);
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+footer p { margin: 0; }
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 40rem) {
+  body { font-size: 16.5px; }
+  .masthead { padding-top: 3.5rem; }
+  .job { grid-template-columns: 1fr; gap: 0; }
+  .when { display: flex; gap: .75rem; align-items: baseline; margin-bottom: .35rem; }
+  .when .where { margin: 0; }
+  .what h3 { margin-top: 0; }
+  .skills { grid-template-columns: 1fr; gap: 1.25rem; }
+  section { padding-top: 2.75rem; }
+}
+
+/* ---------- print: the CV version ---------- */
+
+@media print {
+  :root { --bg: #fff; --ink: #000; --muted: #444; --rule: #bbb; --accent: #000; }
+  @page { margin: 15mm 14mm; }
+  body { font-size: 10pt; line-height: 1.4; }
+  .wrap { max-width: none; padding-inline: 0; }
+  .masthead { padding: 0 0 .8rem; }
+  h1 { font-size: 24pt; }
+  .role { font-size: 11.5pt; }
+  .place { margin-bottom: .8rem; font-size: .68rem; }
+  .lede { margin-top: .8rem; font-size: 10pt; max-width: none; }
+  .links { margin-top: .9rem; font-size: 9.5pt; }
+  .links a { border: none; }
+  section { padding-top: 1.1rem; }
+  h2 { margin-bottom: .7rem; padding-bottom: .35rem; break-after: avoid; }
+  h3 { break-after: avoid; }
+  .duties li { margin-bottom: .2rem; }
+  .job { gap: 0 1.2rem; grid-template-columns: 8rem 1fr; }
+  .skills { gap: .8rem 1.6rem; }
+  .skills > div, .project, .edu-line { break-inside: avoid; }
+  .project { margin-bottom: .9rem; padding-top: .8rem; }
+  .section-note { margin: -.2rem 0 .8rem; }
+  footer { margin-top: 1.2rem; padding-block: .6rem 0; }
+  .skip { display: none; }
+}
