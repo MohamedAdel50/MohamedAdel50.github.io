@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Adel, IT Supervisor, hotel IT</title>
+<meta name="description" content="Eng. Mohamed Adel, IT Supervisor at Meraki and White Hills hotels in Sharm El-Sheikh. Property management systems, hotel networks, CCTV, telephony and backups.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f5257'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23faf8f4' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="place">Sharm El-Sheikh, Egypt</p>
+    <h1>Mohamed Adel</h1>
+    <p class="role">IT Supervisor, hotel IT</p>
+    <p class="lede">
+      I look after the IT that two hotels run on: the property management system at the
+      front desk, the network underneath it, the cameras, the phones and TVs in the guest
+      rooms, and the backups that have to work on the night nobody is watching.
+    </p>
+    <ul class="links">
+      <li><a href="mailto:mo.adel2091@gmail.com">mo.adel2091@gmail.com</a></li>
+      <li><a href="https://github.com/MohamedAdel50">github.com/MohamedAdel50</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section aria-labelledby="profile">
+    <h2 id="profile">Profile</h2>
+    <div class="body">
+      <p>
+        IT Supervisor at Meraki and White Hills hotels since 2022, and system administrator
+        for Opera Cloud. My week is the unglamorous half of hotel IT: knowing what is on the
+        network, noticing what changed, and fixing it before a guest does. That means Cisco
+        and Aruba switching, a FortiGate firewall, the iVMS camera control room, IP telephony
+        and IPTV, GoodSync backups, and the purchasing and stores workflows in SRP and
+        Material Control.
+      </p>
+      <p>
+        I also build the small tools my team was missing, and publish them: a switch health
+        check that walks every Cisco and Aruba switch over SNMP, a PowerShell checker for the
+        cameras and phones that quietly drop off the network, and the checklists and runbooks
+        a hotel IT team actually works from.
+      </p>
+    </div>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <div class="job">
+      <div class="when">
+        <p class="years">2022 to present</p>
+        <p class="where">Sharm El-Sheikh</p>
+      </div>
+      <div class="what">
+        <h3>IT Supervisor</h3>
+        <p class="org">Meraki and White Hills hotels</p>
+        <ul class="duties">
+          <li>System administrator for Opera Cloud, the property management system the front
+            desk, housekeeping and finance work in every day.</li>
+          <li>Maintain the Cisco and Aruba access and core switching across both properties,
+            and the FortiGate firewall at the edge.</li>
+          <li>Run the camera control room on iVMS: recorders, camera health, and the first
+            response when a channel drops.</li>
+          <li>Support IP telephony and IPTV in the guest rooms, and the interfaces the PMS
+            shares with POS, door locks and call accounting.</li>
+          <li>Keep the nightly GoodSync backups running, and test that a restore actually
+            works.</li>
+          <li>Handle purchasing and warehouse workflows in SRP and Material Control, and write
+            the daily operations report for the property each morning.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Technical skills</h2>
+    <dl class="skills">
+      <div>
+        <dt>Property systems</dt>
+        <dd>Opera Cloud (system administrator), Sun &amp; Vision, System Solution, eSignature</dd>
+      </div>
+      <div>
+        <dt>Purchasing and stores</dt>
+        <dd>SRP, Material Control</dd>
+      </div>
+      <div>
+        <dt>Networking</dt>
+        <dd>Cisco IOS and IOS-XE, Aruba ArubaOS-Switch and ArubaOS-CX, VLANs, SNMP v2c and
+          SNMPv3, FortiGate firewall</dd>
+      </div>
+      <div>
+        <dt>Security and CCTV</dt>
+        <dd>iVMS control room, NVR and camera systems, access review, camera and recorder
+          troubleshooting</dd>
+      </div>
+      <div>
+        <dt>Guest room and voice</dt>
+        <dd>IP telephony, IPTV, PMS interfaces to POS, door locks and call accounting</dd>
+      </div>
+      <div>
+        <dt>Backup and continuity</dt>
+        <dd>GoodSync, restore testing, outage runbooks for the PMS, the network and the
+          recorders</dd>
+      </div>
+      <div>
+        <dt>Scripting</dt>
+        <dd>PowerShell, Python (standard library), SNMP polling, HTML, CSS, JavaScript</dd>
+      </div>
+      <div>
+        <dt>Operations</dt>
+        <dd>Daily reporting, shift handover, vendor escalation, spares and device lifecycle</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Selected work</h2>
+    <p class="section-note">Public, with tests that run on every change. All examples use
+      documentation addresses and invented device names.</p>
+
+    <article class="project">
+      <h3><a href="https://github.com/MohamedAdel50/switch-health-check">switch-health-check<span class="go" aria-hidden="true">&#8599;</span></a></h3>
+      <p class="problem">Finding out which switch on the property is down, and which port is
+        taking errors, meant logging into each one in turn.</p>
+      <p class="built">One Python command that polls every Cisco and Aruba switch over SNMPv3,
+        reports the switches, ports and VLANs that need attention, and can trace an IP address
+        back to the switch port it is plugged into. Standard library only, with a simulator so
+        it runs with no hardware.</p>
+      <p class="meta">Python, standard library · SNMPv3 · simulator and tests</p>
+    </article>
+
+    <article class="project">
+      <h3><a href="https://github.com/MohamedAdel50/ip-device-checker">ip-device-checker<span class="go" aria-hidden="true">&#8599;</span></a></h3>
+      <p class="problem">A ping sweep calls half the hotel dead, because cameras and phones
+        often answer nothing while they are working perfectly.</p>
+      <p class="built">A PowerShell script that checks ping and a TCP port per device, sorts
+        the results into online, port closed, ICMP blocked and offline, and writes a CSV.
+        Exit codes make it usable from Task Scheduler.</p>
+      <p class="meta">PowerShell 5.1 and 7 · no modules to install</p>
+    </article>
+
+    <article class="project">
+      <h3><a href="https://github.com/MohamedAdel50/hotel-it-toolkit">hotel-it-toolkit<span class="go" aria-hidden="true">&#8599;</span></a></h3>
+      <p class="problem">The daily, weekly and monthly checks a hotel's systems need lived in
+        one supervisor's head and a few old notes.</p>
+      <p class="built">Checklists for the daily, weekly and monthly rounds, device onboarding,
+        and outage runbooks for the PMS, the network and the camera recorder, written for the
+        first ten minutes of a fault.</p>
+      <p class="meta">Markdown · daily, weekly and monthly rounds · outage runbooks</p>
+    </article>
+
+    <article class="project">
+      <h3><a href="https://github.com/MohamedAdel50/checkmk-network-runbook">checkmk-network-runbook<span class="go" aria-hidden="true">&#8599;</span></a></h3>
+      <p class="problem">A hotel monitor that alerts on everything gets ignored, and then hides
+        the one fault that mattered.</p>
+      <p class="built">A six-part runbook for monitoring a hotel network with Checkmk: hosts and
+        SNMP, service discovery, what to watch on each device class, notifications, and how to
+        cut the noise.</p>
+      <p class="meta">Checkmk · hosts, SNMP, discovery, notifications</p>
+    </article>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <p class="edu-line">Faculty of Computers and Information, Zagazig University, 2019</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <div class="body">
+      <p>
+        Open to IT supervisor and IT manager roles in Egypt and the Gulf, and to freelance work
+        on hotel IT projects: network and CCTV reviews, monitoring setup, and documentation.
+      </p>
+      <ul class="links links--contact">
+        <li><a href="mailto:mo.adel2091@gmail.com">mo.adel2091@gmail.com</a></li>
+        <li><a href="https://github.com/MohamedAdel50">github.com/MohamedAdel50</a></li>
+        <li><span>Sharm El-Sheikh, Egypt</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>&copy; 2026 Eng. Mohamed Adel</p>
+</footer>
+</body>
+</html>
